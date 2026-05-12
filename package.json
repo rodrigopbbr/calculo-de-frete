@@ -1,0 +1,17 @@
+{
+  "name": "calculo-de-frete",
+  "version": "1.0.0",
+  "description": "Aplicacao educacional para calcular frete por peso, regiao e tipo de entrega.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "frete",
+    "javascript",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT"
+}
